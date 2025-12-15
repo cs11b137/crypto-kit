@@ -1,0 +1,43 @@
+{
+  "name": "@wuwenjun/crypto-kit",
+  "version": "0.1.0",
+  "description": "RSA handshake + SM4 encrypted transport + signature + replay protection (browser + Node.js).",
+  "keywords": ["crypto", "sm4", "rsa", "sdk", "axios", "fastify", "security"],
+  "license": "MIT",
+  "author": "wuwenjun",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./node": {
+      "types": "./dist/node/index.d.ts",
+      "import": "./dist/node/index.js",
+      "require": "./dist/node/index.cjs"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest"
+  },
+  "peerDependencies": {
+    "axios": "^1.0.0"
+  },
+  "dependencies": {
+    "sm-crypto": "^0.3.13"
+  },
+  "devDependencies": {
+    "axios": "^1.7.9",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

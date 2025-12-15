@@ -1,0 +1,18 @@
+{
+  "name": "crypto-kit-monorepo",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r dev",
+    "test": "pnpm -r test",
+    "demo:server": "pnpm --filter demo-server dev",
+    "demo:client": "pnpm --filter demo-client dev"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
+
