@@ -1,6 +1,6 @@
 # crypto-kit monorepo
 
-- SDK: `packages/crypto-kit` -> `@wuwenjun/crypto-kit`
+- SDK: `packages/crypto-kit` -> `crypto-kit`
 - Demo server (Fastify): `demos/server`
 - Demo client (Vite + Vue3 + axios): `demos/client`
 
